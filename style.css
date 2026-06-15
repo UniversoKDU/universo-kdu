@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universo KDU | Portal Oficial</title>
+  <meta name="description" content="Portal oficial do Universo KDU, criado por Cleber Massaini. Livros, personagens, facções, linha do tempo e histórias de Suncity." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="sigil">KDU</span>
+      <div>
+        <h1>Universo KDU</h1>
+        <p>Portal Oficial</p>
+      </div>
+    </div>
+    <nav>
+      <a href="#livros">Livros</a>
+      <a href="#timeline">Linha do Tempo</a>
+      <a href="#personagens">Personagens</a>
+      <a href="#faccoes">Facções</a>
+      <a href="#ashes">Ashes in Velvet</a>
+      <a href="#autor">Autor</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Suncity • Ironport • Predadores • Senatus</p>
+        <h2>A escuridão tem história.</h2>
+        <p>
+          Bem-vindo ao portal oficial do Universo KDU: uma saga de vampiros, política,
+          segredos, linhagens antigas, caçadores humanos e cidades onde beleza, sangue
+          e poder disputam o mesmo trono.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#ordem">Começar a leitura</a>
+          <a class="btn secondary" href="#livros">Ver biblioteca</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Último destaque</h3>
+        <p class="book-title">Caleb — Segredos de Veludo</p>
+        <p>
+          Uma Carta Preta força Caleb Sukur a revisitar um passado enterrado.
+          O Anti-Véu ameaça revelar nomes, identidades e verdades capazes de destruir Suncity.
+        </p>
+        <a href="#" class="text-link">Adicionar link da Amazon</a>
+      </div>
+    </section>
+
+    <section id="ordem" class="section">
+      <div class="section-title">
+        <p>Guia do leitor</p>
+        <h2>Ordem de leitura sugerida</h2>
+      </div>
+      <div class="reading-grid">
+        <article><span>01</span><h3>Irmandades</h3><p>O início da estrutura vampírica de Suncity.</p></article>
+        <article><span>02</span><h3>Coroa Rubra</h3><p>O poder começa a cobrar seu preço.</p></article>
+        <article><span>03</span><h3>Preço da Alvorada</h3><p>Segredos antigos avançam contra o Véu.</p></article>
+        <article><span>04</span><h3>Jogo do Império</h3><p>Alianças, traições e política vampírica.</p></article>
+        <article><span>05</span><h3>Queda da Monarquia</h3><p>A coroa de Suncity é colocada em xeque.</p></article>
+        <article><span>06</span><h3>Trono Eterno</h3><p>Uma nova era começa.</p></article>
+        <article><span>07</span><h3>Predadores de Sombra</h3><p>Os humanos entram na guerra.</p></article>
+        <article><span>08</span><h3>Segredos de Veludo</h3><p>Caleb encara o passado e o Anti-Véu.</p></article>
+      </div>
+    </section>
+
+    <section id="livros" class="section dark-panel">
+      <div class="section-title">
+        <p>Biblioteca</p>
+        <h2>Livros do Universo KDU</h2>
+      </div>
+      <div class="book-grid">
+        <article class="book-card"><div class="cover">CAPA</div><h3>Irmandades</h3><p>Saga Principal</p><a href="#">Amazon</a></article>
+        <article class="book-card"><div class="cover">CAPA</div><h3>Coroa Rubra</h3><p>Saga Principal</p><a href="#">Amazon</a></article>
+        <article class="book-card"><div class="cover">CAPA</div><h3>Preço da Alvorada</h3><p>Saga Principal</p><a href="#">Amazon</a></article>
+        <article class="book-card"><div class="cover">CAPA</div><h3>Jogo do Império</h3><p>Saga Principal</p><a href="#">Amazon</a></article>
+        <article class="book-card"><div class="cover">CAPA</div><h3>Queda da Monarquia</h3><p>Saga Principal</p><a href="#">Amazon</a></article>
+        <article class="book-card"><div class="cover">CAPA</div><h3>Trono Eterno</h3><p>Saga Principal</p><a href="#">Amazon</a></article>
+        <article class="book-card"><div class="cover">CAPA</div><h3>Predadores de Sombra</h3><p>Spin-off</p><a href="#">Amazon</a></article>
+        <article class="book-card"><div class="cover">CAPA</div><h3>Segredos de Veludo</h3><p>Spin-off</p><a href="#">Amazon</a></article>
+      </div>
+    </section>
+
+    <section id="timeline" class="section">
+      <div class="section-title">
+        <p>Cronologia</p>
+        <h2>Linha do tempo</h2>
+      </div>
+      <div class="timeline">
+        <div><strong>1979</strong><p>Thomas Torn e os Ashes in Velvet cruzam a fronteira entre palco e eternidade.</p></div>
+        <div><strong>2020</strong><p>Alanis Smith deixa a vida humana para trás e nasce Alexandra Roxxane.</p></div>
+        <div><strong>2026</strong><p>Suncity enfrenta o Anti-Véu, Ironport, o Conclave Arcano e a tensão da emancipação.</p></div>
+      </div>
+    </section>
+
+    <section id="personagens" class="section dark-panel">
+      <div class="section-title">
+        <p>Enciclopédia KDU</p>
+        <h2>Personagens centrais</h2>
+      </div>
+      <div class="character-grid">
+        <article><h3>Kassandra Chernysheva</h3><p>Monarca de Suncity. Fria, estratégica e impossível de ignorar.</p></article>
+        <article><h3>Thomas Torn</h3><p>O Louco de Suncity. Mercenário, músico e força de ruptura.</p></article>
+        <article><h3>Caleb Sukur</h3><p>Patriarca dos Encantados. Mestre dos segredos e da informação.</p></article>
+        <article><h3>Alexandra Roxxane</h3><p>Ministra dos Encantados. Beleza, trauma e poder em equilíbrio instável.</p></article>
+        <article><h3>Darryl Lance</h3><p>Ministro dos Errantes. Diplomacia, sangue frio e lealdade calculada.</p></article>
+        <article><h3>Véspera Vale</h3><p>Bruxa Arcana. Uma chama azul acesa no coração da guerra.</p></article>
+      </div>
+    </section>
+
+    <section id="faccoes" class="section">
+      <div class="section-title">
+        <p>Mapa político</p>
+        <h2>Facções e forças</h2>
+      </div>
+      <div class="faction-list">
+        <p><strong>Senatus:</strong> o centro político vampírico de Suncity.</p>
+        <p><strong>Encantados:</strong> beleza, influência, luxo e manipulação social.</p>
+        <p><strong>Errantes:</strong> independentes, perigosos e difíceis de controlar.</p>
+        <p><strong>Fragmentados:</strong> sobreviventes quebrados pela própria eternidade.</p>
+        <p><strong>Predadores:</strong> humanos treinados para enfrentar o impossível.</p>
+        <p><strong>Conclave Arcano:</strong> poder oculto, biotoxinas e magia vampírica.</p>
+      </div>
+    </section>
+
+    <section id="ashes" class="section ashes">
+      <div>
+        <p class="eyebrow">Música dentro da noite</p>
+        <h2>Ashes in Velvet</h2>
+        <p>
+          Alguns os conhecem como músicos. Outros, como sobreviventes. Em Suncity,
+          o Ashes in Velvet é mais do que uma banda: é memória, arma e cicatriz.
+        </p>
+      </div>
+    </section>
+
+    <section id="autor" class="section author">
+      <div class="section-title">
+        <p>Criação</p>
+        <h2>Cleber Massaini</h2>
+      </div>
+      <p>
+        Autor e criador do Universo KDU, uma saga literária construída sobre vampiros,
+        política, tragédias pessoais, cidades secretas e personagens que carregam o peso
+        de muitas vidas.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© Universo KDU — Portal oficial. Criado por Cleber Massaini.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
